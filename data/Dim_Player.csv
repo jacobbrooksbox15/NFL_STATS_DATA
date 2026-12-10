@@ -412,7 +412,7 @@ player_id,player_name,position,team,status,headshot_url
 00-0038579,Aidan O'Connell,QB,LV,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/bcejxo7ofgk5pszhup12"
 00-0038582,Clayton Tune,QB,BUF,DEV,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/qf8khbyllgjzfyqd3yuz"
 00-0038589,Josh Whyle,TE,GB,RES,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/an9hxzbzmg6kgkdai022"
-00-0038590,Justin Shorter,WR,PHI,DEV,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/htymyxoyw1hh52zoo3lb"
+00-0038590,Justin Shorter,WR,PHI,CUT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/htymyxoyw1hh52zoo3lb"
 00-0038597,Chase Brown,RB,CIN,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/tch3y6jlj7khvyi9jg0c"
 00-0038606,Parker Washington,WR,JAX,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/yn0hc5xrz5nqeccg8two"
 00-0038608,Kayshon Boutte,WR,HOU,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/afjemks6p7md28t57f0g"
@@ -830,7 +830,7 @@ player_id,player_name,position,team,status,headshot_url
 00-0040991,Elijah Tau-Tolliver,RB,BAL,CUT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/lupgcteiumxkemycok75"
 00-0040996,Jacob Clark,QB,LV,CUT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/zw2yzeb5jhowboogfpki"
 00-0040998,Roman Hemby,RB,LV,DEV,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/n8js64cgcfhkllrvxw5x"
-00-0041001,Matt Lauter,TE,NO,DEV,
+00-0041001,Matt Lauter,TE,NO,CUT,
 00-0041004,Chase Roberts,WR,LV,RES,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/bqncmkjxb7rcvfuhe1ss"
 00-0041005,Corey Rucker,WR,LV,CUT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/nabhgywifegiuohtg6fq"
 00-0041011,E.J. Williams Jr.,WR,CAR,CUT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/vajaprynilirvbzf7m1o"
