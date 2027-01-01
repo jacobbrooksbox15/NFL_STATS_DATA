@@ -320,7 +320,7 @@ player_id,player_name,position,team,status,headshot_url
 00-0037340,Zaire Mitchell-Paden,TE,CLE,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/dvbehofycluge1uowtic"
 00-0037348,Tanner Conner,TE,NE,DEV,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/aqg2br8ixm5d0hwxy5jj"
 00-0037380,Kaden Davis,WR,CHI,DEV,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/j4pxqpw02oztmctolcdr"
-00-0037382,Brandon Johnson,WR,PIT,DEV,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/pjdx1jdr9snczoeyevli"
+00-0037382,Brandon Johnson,WR,PIT,CUT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/pjdx1jdr9snczoeyevli"
 00-0037410,Jashaun Corbin,RB,DAL,DEV,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/ovzlcbe1osd6ugfxu55d"
 00-0037422,Kendric Pryor,WR,CIN,CUT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/fpklza3pwkzdiqjqlene"
 00-0037475,Stone Smartt,TE,NO,DEV,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/mtubq3uwc8edkkchxzxb"
@@ -672,7 +672,7 @@ player_id,player_name,position,team,status,headshot_url
 00-0040242,Jacory Croskey-Merritt,RB,WAS,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/qew4qhlj4yuf50voko61"
 00-0040244,Moliki Matavao,TE,NO,RES,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/q0qkssp2wjqgwqutfijl"
 00-0040247,Junior Bergen,WR,NYJ,CUT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/k8itazswvewvavt8ibpj"
-00-0040259,Gage Larvadain,WR,BAL,DEV,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/k0olwdxot32da8syp0a2"
+00-0040259,Gage Larvadain,WR,BAL,ACT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/k0olwdxot32da8syp0a2"
 00-0040260,Ahmani Marshall,RB,CAR,DEV,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/rmzxp0obmznym5hv5ndh"
 00-0040265,Ja'Seem Reed,WR,CAR,DEV,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/uh29rkmiggnca0qq7vil"
 00-0040275,JP Richardson,WR,CHI,DEV,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/nuddjnokkbmgelwautbg"
@@ -905,7 +905,7 @@ player_id,player_name,position,team,status,headshot_url
 00-0041206,Alex Bullock,WR,JAX,RET,
 00-0041207,Ethan Conner,TE,MIA,CUT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/hmabu7fiufpd0w5bn0o1"
 00-0041215,Ben Patterson,WR,CLE,CUT,
-00-0041216,Trebor Pena,WR,JAX,DEV,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/odtp8h91i2q8mjwbtypa"
+00-0041216,Trebor Pena,WR,JAX,CUT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/odtp8h91i2q8mjwbtypa"
 00-0041217,J'Mari Taylor,RB,JAX,DEV,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/bllauluwnbc34h7uzuom"
 00-0041220,Michael Wortham,WR,JAX,DEV,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/vu5tb8rwe3rwu9vlpzvj"
 00-0041221,Jackson Acker,RB,SEA,CUT,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/wkeuy1ijmm6fcfir7ndk"
